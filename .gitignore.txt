@@ -1,0 +1,9 @@
+# Mengabaikan folder dependensi
+node_modules/
+
+# Mengabaikan berkas variabel lingkungan yang berisi kunci rahasia
+.env
+
+# Mengabaikan berkas sistem operasi dan log
+.DS_Store
+npm-debug.log*
